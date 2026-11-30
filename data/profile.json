@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T13:36:09.181Z",
+  "generatedAt": "2026-11-30T15:48:51.572Z",
   "contributions": {
-    "total": 3016,
-    "activeDays": 142,
+    "total": 3478,
+    "activeDays": 143,
     "longestStreak": 23,
     "bestDay": {
       "date": "2026-11-28",
-      "count": 597
+      "count": 751
     },
     "days": [
       {
@@ -1451,23 +1451,27 @@
       },
       {
         "date": "2026-11-25",
-        "count": 146
+        "count": 264
       },
       {
         "date": "2026-11-26",
-        "count": 143
+        "count": 241
       },
       {
         "date": "2026-11-27",
-        "count": 88
+        "count": 125
       },
       {
         "date": "2026-11-28",
-        "count": 597
+        "count": 751
       },
       {
         "date": "2026-11-29",
-        "count": 21
+        "count": 63
+      },
+      {
+        "date": "2026-11-30",
+        "count": 13
       }
     ]
   },
@@ -1475,33 +1479,33 @@
   "languages": [
     {
       "name": "TypeScript",
-      "share": 25.8
+      "share": 25.6
     },
     {
       "name": "Go",
-      "share": 18.2
+      "share": 18
     },
     {
       "name": "Rust",
-      "share": 14.1
+      "share": 14
     },
     {
       "name": "C++",
-      "share": 13.6
+      "share": 13.5
     },
     {
       "name": "Swift",
-      "share": 8.1
+      "share": 8.3
     },
     {
       "name": "Other",
-      "share": 20.3
+      "share": 20.6
     }
   ],
   "recent": [
     {
       "name": "riflo",
-      "pushedAt": "2026-11-29T11:54:29Z",
+      "pushedAt": "2026-11-30T14:39:48Z",
       "language": "Rust"
     },
     {
