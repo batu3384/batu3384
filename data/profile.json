@@ -1,42 +1,14 @@
 {
-  "generatedAt": "2026-12-05T13:31:21.875Z",
+  "generatedAt": "2026-12-06T13:43:51.008Z",
   "contributions": {
-    "total": 3573,
-    "activeDays": 148,
+    "total": 3126,
+    "activeDays": 149,
     "longestStreak": 23,
     "bestDay": {
       "date": "2026-11-28",
-      "count": 751
+      "count": 597
     },
     "days": [
-      {
-        "date": "2025-11-30",
-        "count": 0
-      },
-      {
-        "date": "2025-12-01",
-        "count": 0
-      },
-      {
-        "date": "2025-12-02",
-        "count": 0
-      },
-      {
-        "date": "2025-12-03",
-        "count": 0
-      },
-      {
-        "date": "2025-12-04",
-        "count": 0
-      },
-      {
-        "date": "2025-12-05",
-        "count": 0
-      },
-      {
-        "date": "2025-12-06",
-        "count": 0
-      },
       {
         "date": "2025-12-07",
         "count": 0
@@ -1451,27 +1423,27 @@
       },
       {
         "date": "2026-11-25",
-        "count": 323
+        "count": 205
       },
       {
         "date": "2026-11-26",
-        "count": 242
+        "count": 144
       },
       {
         "date": "2026-11-27",
-        "count": 125
+        "count": 88
       },
       {
         "date": "2026-11-28",
-        "count": 751
+        "count": 597
       },
       {
         "date": "2026-11-29",
-        "count": 68
+        "count": 37
       },
       {
         "date": "2026-11-30",
-        "count": 19
+        "count": 12
       },
       {
         "date": "2026-12-01",
@@ -1487,15 +1459,19 @@
       },
       {
         "date": "2026-12-04",
-        "count": 6
+        "count": 7
       },
       {
         "date": "2026-12-05",
-        "count": 9
+        "count": 1
+      },
+      {
+        "date": "2026-12-06",
+        "count": 5
       }
     ]
   },
-  "publicRepos": 24,
+  "publicRepos": 20,
   "languages": [
     {
       "name": "TypeScript",
@@ -1519,19 +1495,19 @@
     },
     {
       "name": "Other",
-      "share": 21.6
+      "share": 21.5
     }
   ],
   "recent": [
     {
+      "name": "byteback",
+      "pushedAt": "2026-12-06T10:55:32Z",
+      "language": "C++"
+    },
+    {
       "name": "pi-gateway",
       "pushedAt": "2026-12-04T16:00:50Z",
       "language": "Shell"
-    },
-    {
-      "name": "byteback",
-      "pushedAt": "2026-12-04T14:29:03Z",
-      "language": "C++"
     },
     {
       "name": "riflo",
