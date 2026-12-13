@@ -1,42 +1,14 @@
 {
-  "generatedAt": "2026-12-12T19:53:08.491Z",
+  "generatedAt": "2026-12-13T19:17:42.958Z",
   "contributions": {
-    "total": 3210,
-    "activeDays": 155,
+    "total": 3326,
+    "activeDays": 154,
     "longestStreak": 23,
     "bestDay": {
       "date": "2026-11-28",
       "count": 597
     },
     "days": [
-      {
-        "date": "2025-12-07",
-        "count": 0
-      },
-      {
-        "date": "2025-12-08",
-        "count": 0
-      },
-      {
-        "date": "2025-12-09",
-        "count": 0
-      },
-      {
-        "date": "2025-12-10",
-        "count": 0
-      },
-      {
-        "date": "2025-12-11",
-        "count": 3
-      },
-      {
-        "date": "2025-12-12",
-        "count": 0
-      },
-      {
-        "date": "2025-12-13",
-        "count": 4
-      },
       {
         "date": "2025-12-14",
         "count": 0
@@ -1491,41 +1463,45 @@
       },
       {
         "date": "2026-12-12",
-        "count": 4
+        "count": 13
+      },
+      {
+        "date": "2026-12-13",
+        "count": 107
       }
     ]
   },
   "publicRepos": 20,
   "languages": [
     {
+      "name": "C++",
+      "share": 20.5
+    },
+    {
       "name": "TypeScript",
-      "share": 21.1
+      "share": 20
     },
     {
       "name": "Go",
-      "share": 17.6
-    },
-    {
-      "name": "C++",
-      "share": 16.4
+      "share": 16.7
     },
     {
       "name": "Rust",
-      "share": 13.7
+      "share": 13
     },
     {
       "name": "Swift",
-      "share": 8.1
+      "share": 7.7
     },
     {
       "name": "Other",
-      "share": 23
+      "share": 22.1
     }
   ],
   "recent": [
     {
       "name": "byteback",
-      "pushedAt": "2026-12-12T15:32:54Z",
+      "pushedAt": "2026-12-13T14:41:11Z",
       "language": "C++"
     },
     {
