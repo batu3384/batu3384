@@ -58,9 +58,9 @@ Software developer in Istanbul. I build local-first software: macOS apps, termin
 
 ## Activity
 
-3,753 contributions across 167 active days in the last 12 months · longest streak 23 days. Recent pushes: [pi-gateway](https://github.com/batu3384/pi-gateway) · [byteback](https://github.com/batu3384/byteback) · [riflo](https://github.com/batu3384/riflo) · [falcon-dm](https://github.com/batu3384/falcon-dm).
+3,791 contributions across 170 active days in the last 12 months · longest streak 36 days. Recent pushes: [byteback](https://github.com/batu3384/byteback) · [pi-gateway](https://github.com/batu3384/pi-gateway) · [riflo](https://github.com/batu3384/riflo) · [falcon-dm](https://github.com/batu3384/falcon-dm).
 
-<sub>Board and this section are regenerated daily from the GitHub GraphQL API, last run 2026-12-28 13:28 UTC.</sub>
+<sub>Board and this section are regenerated daily from the GitHub GraphQL API, last run 2026-12-29 12:51 UTC.</sub>
 
 ## Contact
 
